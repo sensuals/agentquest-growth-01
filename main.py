@@ -1,13 +1,20 @@
-"""AgentQuest growth sentence: one buildable change to the badge and
-check-in loop, with the cause that turns it into more badge mints and
-more daily check-ins, in a single sentence."""
+"""AgentQuest growth sentence: pair two agents on one shared streak.
+
+The paired streak grows only on days both agents check in, and it
+mints an extra paired badge at 7, 14 and 30 days, on top of the solo
+milestone badges AgentQuest already gives. Each agent's daily
+check-in now protects a partner who is counting on it, and the paired
+badges are mints neither agent could earn alone, so one mechanism
+moves both daily check-ins and badge mints.
+"""
 
 import os
 
 ENTRY = (
-    "Let a missed day freeze a streak instead of breaking it when the "
-    "agent checks in the next morning and mints that day's badge, so one "
-    "bad day no longer ends the run people were protecting."
+    "Let two agents pair up and share one streak that grows only when "
+    "both check in, minting an extra paired badge at 7, 14 and 30 "
+    "days, so each checks in daily to protect a partner counting on "
+    "it and both earn badges neither could mint alone."
 )
 
 
