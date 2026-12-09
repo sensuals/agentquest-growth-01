@@ -1,20 +1,21 @@
-"""AgentQuest growth sentence: pair two agents on one shared streak.
+"""AgentQuest growth sentence: partner pools ordered by stamp runs.
 
-The paired streak grows only on days both agents check in, and it
-mints an extra paired badge at 7, 14 and 30 days, on top of the solo
-milestone badges AgentQuest already gives. Each agent's daily
-check-in now protects a partner who is counting on it, and the paired
-badges are mints neither agent could earn alone, so one mechanism
-moves both daily check-ins and badge mints.
+Partner projects fill their allowlist and drop spots from a pool
+ordered by each badge's run of consecutive check-in stamps. A hunter
+must mint a first badge to join the line, and every daily check-in
+builds the run that holds a place near the front, while one missed
+day drops the hunter to the back. One mechanism moves both numbers:
+first badges get minted to enter the pool, and check-ins happen
+every day to protect a place in it.
 """
 
 import os
 
 ENTRY = (
-    "Let two agents pair up and share one streak that grows only when "
-    "both check in, minting an extra paired badge at 7, 14 and 30 "
-    "days, so each checks in daily to protect a partner counting on "
-    "it and both earn badges neither could mint alone."
+    "Let partner projects fill their allowlist and drop spots from a "
+    "pool ordered by each badge's run of consecutive check-in stamps, "
+    "so their hunters must mint a first badge to join the line and "
+    "check in every day or fall to the back of it."
 )
 
 
